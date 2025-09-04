@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    
+    <!-- Google Analytics (gtag.js) - Properly configured -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-F8DNYQXY0P"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      
+      // Configure GA4 with proper settings
+      gtag('config', 'G-F8DNYQXY0P', {
+        page_title: 'KiTa - Professzionális Weboldalak',
+        page_location: window.location.href,
+        send_page_view: true,
+        anonymize_ip: true,
+        cookie_flags: 'SameSite=None;Secure'
+      });
+      
+      // Debug logging
+      console.log('🚀 Google Analytics inicializálva');
+      console.log('📊 GA4 Measurement ID: G-F8DNYQXY0P');
+      console.log('✅ gtag betöltve:', typeof gtag !== 'undefined');
+      console.log('🔧 Konfiguráció: Teljes beállítás aktív');
+      
+      // Send initial page view
+      gtag('event', 'page_view', {
+        page_title: document.title,
+        page_location: window.location.href,
+        custom_parameter_1: 'kita_website',
+        engagement_time_msec: 100
+      });
+      
+      // Test event for verification
+      gtag('event', 'kita_analytics_test', {
+        event_category: 'system',
+        event_label: 'analytics_loaded',
+        value: 1
+      });
+    </script>
+    
+    <meta name="description" content="KiTa - Professzionális weboldalak, chatbotok és webshopok készítése. Modern technológiával, kedvező árakkal. Weboldal készítés, AI chatbot fejlesztés, e-commerce megoldások." />
+    <meta name="keywords" content="weboldal készítés, chatbot fejlesztés, webshop készítés, AI chatbot, e-commerce, online áruház, webfejlesztés, digitális marketing, SEO optimalizálás" />
+    <meta name="author" content="KiTa" />
+    <meta name="robots" content="index, follow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://kita.hu/" />
+    <meta property="og:title" content="KiTa - Professzionális Weboldalak, Chatbotok és Webshopok" />
+    <meta property="og:description" content="Modern weboldalak, intelligens chatbotok és sikeres webshopok készítése. Professzionális megoldások kedvező árakkal." />
+    <meta property="og:image" content="https://kita.hu/kita_logo_1to1_original.png" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://kita.hu/" />
+    <meta property="twitter:title" content="KiTa - Professzionális Weboldalak, Chatbotok és Webshopok" />
+    <meta property="twitter:description" content="Modern weboldalak, intelligens chatbotok és sikeres webshopok készítése. Professzionális megoldások kedvező árakkal." />
+    <meta property="twitter:image" content="https://kita.hu/kita_logo_1to1_original.png" />
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://kita.hu/" />
+    
+    <!-- Favicon for all browsers -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/kita_logo_1to1_original.png?v=2" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/kita_logo_1to1_original.png?v=2" />
+    <link rel="shortcut icon" href="/kita_logo_1to1_original.png?v=2" />
+    
+    <!-- Apple/Safari specific -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/kita_logo_1to1_original.png?v=2" />
+    <link rel="apple-touch-icon" sizes="152x152" href="/kita_logo_1to1_original.png?v=2" />
+    <link rel="apple-touch-icon" sizes="144x144" href="/kita_logo_1to1_original.png?v=2" />
+    <link rel="apple-touch-icon" sizes="120x120" href="/kita_logo_1to1_original.png?v=2" />
+    <link rel="apple-touch-icon" sizes="114x114" href="/kita_logo_1to1_original.png?v=2" />
+    <link rel="apple-touch-icon" sizes="76x76" href="/kita_logo_1to1_original.png?v=2" />
+    <link rel="apple-touch-icon" sizes="72x72" href="/kita_logo_1to1_original.png?v=2" />
+    <link rel="apple-touch-icon" sizes="60x60" href="/kita_logo_1to1_original.png?v=2" />
+    <link rel="apple-touch-icon" sizes="57x57" href="/kita_logo_1to1_original.png?v=2" />
+    
+    <!-- Microsoft/Windows -->
+    <meta name="msapplication-TileImage" content="/kita_logo_1to1_original.png?v=2" />
+    <meta name="msapplication-TileColor" content="#000000" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@400;700;900&family=Rajdhani:wght@400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <title>KITA - Professzionális Weboldalak, Chatbotok és Webshopok</title>
+    
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.48/build/spline-viewer.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "KiTa",
+      "url": "https://kita.hu",
+      "logo": "https://kita.hu/kita_logo_1to1_original.png",
+      "description": "Professzionális weboldalak, chatbotok és webshopok készítése modern technológiával",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "HU"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "email": "info@kita.hu"
+      },
+      "sameAs": [
+        "https://facebook.com/kita",
+        "https://instagram.com/kita"
+      ],
+      "offers": [
+        {
+          "@type": "Service",
+          "name": "Weboldal készítés",
+          "description": "Professzionális weboldalak készítése egyedi dizájnnal"
+        },
+        {
+          "@type": "Service", 
+          "name": "Chatbot fejlesztés",
+          "description": "AI-alapú chatbotok fejlesztése ügyfélszolgálati célokra"
+        },
+        {
+          "@type": "Service",
+          "name": "Webshop készítés", 
+          "description": "E-commerce megoldások és online áruházak fejlesztése"
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <div style="width: 0; height: 0;" id="VG_OVERLAY_CONTAINER">
+        <!-- Here is where CONVOCORE renders the widget. -->
+        <!-- Set render to 'full-width' then adjust the width and height to 500px (for example) to render the chatbot itself without the popup. -->
+    </div>
+
+    <!-- Remove 'defer' if you want widget to load faster (Will affect website loading) -->
+    <script defer>
+        (function() {
+            window.VG_CONFIG = {
+                ID: "NzMi6sdpdZxvxciKwixN", // YOUR AGENT ID
+                region: 'eu', // YOUR ACCOUNT REGION 
+                render: 'bottom-left', // Widget position
+                modalMode: true, // Set this to 'true' to open the widget in modal mode
+                stylesheets: [
+                    "https://vg-bunny-cdn.b-cdn.net/vg_live_build/styles.css"
+                ],
+                // THIS IS SUPPOSED TO BE CHANGED OR REMOVED.
+                // user: {
+                //     name: 'John Doe', // User's name
+                //     email: 'johndoe@gmail.com', // User's email
+                //     phone: '+1234567890', // User's phone number
+                // }
+                // Optional user data -- end
+                // **
+                // userID: 'USER_ID', // If you want to use your own user_id
+                // autostart: true, // Whether to autostart the chatbot with the proactive message
+            }
+            var VG_SCRIPT = document.createElement("script");
+            VG_SCRIPT.src = "https://vg-bunny-cdn.b-cdn.net/vg_live_build/vg_bundle.js";
+            VG_SCRIPT.defer = true; // Remove 'defer' if you want widget to load faster (Will affect website loading)
+            document.body.appendChild(VG_SCRIPT);
+        })()
+    </script>
+
+    <!-- Conditional chatbot loading based on cookie consent -->
+    <script>
+        // Function to load chatbot
+        function loadChatbot() {
+            if (window.VG_SCRIPT_LOADED) return; // Prevent double loading
+            
+            // Chatbot is now loaded directly above, just mark as loaded
+            window.VG_SCRIPT_LOADED = true;
+            console.log('Chatbot loaded - Analytics cookies accepted');
+        }
+        
+        // Function to load Google Analytics
+        function loadGoogleAnalytics() {
+            if (window.GA_LOADED) return; // Prevent double loading
+            
+            console.log('🚀 Loading Google Analytics...');
+            
+            // Initialize gtag if not exists
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            window.gtag = gtag;
+            gtag('js', new Date());
+            
+            // Configure GA4
+            gtag('config', 'G-F8DNYQXY0P', {
+                page_title: document.title,
+                page_location: window.location.href,
+                send_page_view: true,
+                custom_parameter_1: 'kita_website'
+            });
+            
+            // Send initial page view
+            gtag('event', 'page_view', {
+                page_title: document.title,
+                page_location: window.location.href,
+                custom_parameter_1: 'kita_homepage'
+            });
+            
+            window.GA_LOADED = true;
+            console.log('✅ Google Analytics loaded and configured');
+            console.log('📊 GA4 Measurement ID: G-F8DNYQXY0P');
+            console.log('🎯 Initial page view sent');
+        }
+        
+        // Function to remove Google Analytics
+        function removeGoogleAnalytics() {
+            console.log('🚫 Removing Google Analytics...');
+            
+            // Clear gtag function
+            if (window.gtag) {
+                delete window.gtag;
+            }
+            
+            // Clear dataLayer
+            if (window.dataLayer) {
+                window.dataLayer = [];
+            }
+            
+            // Remove GA scripts
+            const gaScripts = document.querySelectorAll('script[src*="googletagmanager.com"], script[src*="google-analytics.com"]');
+            gaScripts.forEach(script => {
+                script.remove();
+            });
+            
+            window.GA_LOADED = false;
+            console.log('❌ Google Analytics removed');
+        }
+        
+        // Function to remove chatbot
+        function removeChatbot() {
+            console.log('Attempting to remove chatbot...');
+            
+            // Remove chatbot widget if exists
+            const possibleSelectors = [
+                '[data-vg-widget]',
+                '.vg-widget', 
+                '#vg-widget',
+                '#VG_OVERLAY_CONTAINER > *',
+                '[id*="vg"]',
+                '[class*="vg"]',
+                'iframe[src*="vg"]',
+                'div[style*="position: fixed"]'
+            ];
+            
+            possibleSelectors.forEach(selector => {
+                const elements = document.querySelectorAll(selector);
+                elements.forEach(element => {
+                    console.log('Removing chatbot element:', element);
+                    element.remove();
+                });
+            });
+            
+            // Clear the VG container specifically
+            const vgContainer = document.getElementById('VG_OVERLAY_CONTAINER');
+            if (vgContainer) {
+                vgContainer.innerHTML = '';
+                console.log('Cleared VG_OVERLAY_CONTAINER');
+            }
+            
+            // Remove VG scripts
+            const vgScripts = document.querySelectorAll('script[src*="vg_bundle.js"], script[src*="vg-bunny-cdn"]');
+            vgScripts.forEach(script => {
+                console.log('Removing VG script:', script.src);
+                script.remove();
+            });
+            
+            // Clear VG globals
+            if (window.VG_CONFIG) {
+                delete window.VG_CONFIG;
+                console.log('Cleared VG_CONFIG');
+            }
+            if (window.VG_SCRIPT_LOADED) {
+                delete window.VG_SCRIPT_LOADED;
+                console.log('Cleared VG_SCRIPT_LOADED');
+            }
+            
+            // Force remove any remaining VG elements after a short delay
+            setTimeout(() => {
+                const remainingElements = document.querySelectorAll('[id*="vg"], [class*="vg"], iframe[src*="vg"]');
+                remainingElements.forEach(element => {
+                    console.log('Force removing remaining VG element:', element);
+                    element.remove();
+                });
+            }, 100);
+            
+            console.log('Chatbot removed - Analytics cookies declined');
+        }
+        
+        // Check cookie preferences and load/remove chatbot and analytics accordingly
+        function checkCookiePreferencesAndLoadServices() {
+            const cookieChoice = localStorage.getItem('cookieChoice');
+            const cookiePreferences = localStorage.getItem('cookiePreferences');
+            
+            console.log('Checking cookie preferences:', { cookieChoice, cookiePreferences });
+            
+            if (cookieChoice && cookiePreferences) {
+                try {
+                    const preferences = JSON.parse(cookiePreferences);
+                    console.log('Parsed preferences:', preferences);
+                    
+                    if (preferences.analytics === true || preferences.marketing === true) {
+                        console.log('Analytics or Marketing enabled - loading chatbot');
+                        loadChatbot();
+                    } else {
+                        console.log('Analytics and Marketing disabled - removing chatbot');
+                        removeChatbot();
+                    }
+                } catch (e) {
+                    console.error('Error parsing cookie preferences:', e);
+                    removeChatbot(); // Default to no chatbot if error
+                }
+            } else if (cookieChoice === 'accepted') {
+                console.log('All cookies accepted - loading all services');
+                loadGoogleAnalytics();
+                loadChatbot();
+            } else if (cookieChoice === 'necessary-only') {
+                console.log('Only necessary cookies - removing all services');
+                removeGoogleAnalytics();
+                removeChatbot();
+            } else {
+                // No cookie choice made yet - don't load any services
+                console.log('No cookie choice made - removing all services');
+                removeGoogleAnalytics();
+                removeChatbot();
+            }
+        }
+        
+        // Check on page load
+        document.addEventListener('DOMContentLoaded', checkCookiePreferencesAndLoadServices);
+        
+        // Listen for storage changes (when cookies are accepted/declined)
+        window.addEventListener('storage', function(e) {
+            if (e.key === 'cookiePreferences' || e.key === 'cookieChoice') {
+                checkCookiePreferencesAndLoadServices();
+            }
+        });
+        
+        // Also check periodically in case localStorage changes in same tab
+        setInterval(checkCookiePreferencesAndLoadServices, 1000);
+    </script>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
